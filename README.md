@@ -1,0 +1,1479 @@
+## ⚠ Legal Disclaimer
+
+This project is made for educational and ethical testing purposes only. Usage of this tool for attacking targets without prior mutual consent is illegal. Developers assume no liability and are not responsible for any misuse or damage caused by this tool.
+
+---
+
+## Table of Contents
+
+- [ABTasty API Key](#abtasty-api-key)
+- [Algolia API key](#algolia-api-key)
+- [Amplitude API Keys](#amplitude-api-keys)
+- [Asana Access Token](#asana-access-token)
+- [AWS Access Key ID and Secret](#aws-access-key-id-and-secret)
+- [Azure Application Insights APP ID and API Key](#azure-application-insights-app-id-and-api-key)
+- [Bazaarvoice Passkey](#bazaarvoice-passkey)
+- [Bing Maps API Key](#bing-maps-api-key)
+- [Bit.ly Access token](#bitly-access-token)
+- [Branch.IO Key and Secret](#branchio-key-and-secret)
+- [BrowserStack Access Key](#browserstack-access-key)
+- [Buildkite Access token](#buildkite-access-token)
+- [ButterCMS API Key](#buttercms-api-key)
+- [Calendly API Key](#calendly-api-key)
+- [ChatGPT / OpenAI API Key](#chatgptopenai-api-key)
+- [CircleCI Access Token](#circleci-access-token)
+- [Cloudflare API key](#cloudflare-api-key)
+- [Cognito IDP Signup Enabled](#cognito-idp-signup-enabled)
+- [Contentful Access Token](#contentful-access-token)
+- [Cypress Record Key](#cypress-record-key)
+- [DataDog API key](#datadog-api-key)
+- [Databricks API key](#databricks-api-key)
+- [Delighted API key](#delighted-api-key)
+- [Deviant Art Access Token](#deviant-art-access-token)
+- [Deviant Art Secret](#deviant-art-secret)
+- [DeepSeek API Key](#deepseek-api-key)
+- [Dropbox API](#dropbox-api)
+- [Facebook Access Token](#facebook-access-token)
+- [Facebook AppSecret](#facebook-appsecret)
+- [Firebase](#firebase)
+- [Firebase Cloud Messaging (FCM)](#firebase-cloud-messaging)
+- [FreshDesk API Key](#freshdesk-api-key)
+- [Github client id and client secret](#github-client-id-and-client-secret)
+- [GitHub private SSH key](#github-private-ssh-key)
+- [Github Token](#github-token)
+- [Gitlab personal access token](#gitlab-personal-access-token)
+- [GitLab runner registration token](#gitlab-runner-registration-token)
+- [Google Cloud Service Account credentials](#google-cloud-service-account-credentials)
+- [Google Gemini API Key](#google-gemini-api-key)
+- [Google Maps API key](#google-maps-api-key)
+- [Google Recaptcha key](#google-recaptcha-key)
+- [Grafana Access Token](#grafana-access-token)
+- [HashiCorp Vault Token](#hashicorp-vault-token)
+- [Help Scout OAUTH](#help-scout-oauth)
+- [Heroku API key](#heroku-api-key)
+- [HubSpot API key](#hubspot-api-key)
+- [Infura API key](#infura-api-key)
+- [Instagram Access Token](#instagram-access-token)
+- [Instagram Basic Display API Access Token](#instagram-basic-display-api-access-token)
+- [Instagram Graph API Access Token](#instagram-graph-api-access-token)
+- [Ipstack API Key](#ipstack-api-key)
+- [Iterable API Key](#iterable-api-key)
+- [JumpCloud API Key](#jumpcloud-api-key)
+- [Jumio API Key](#jumio-api-key)
+- [Keen.io API Key](#keenio-api-key)
+- [LinkedIn OAUTH](#linkedin-oauth)
+- [Lokalise API Key](#lokalise-api-key)
+- [Loqate API Key](#loqate-api-key)
+- [MailChimp API Key](#mailchimp-api-key)
+- [MailGun Private Key](#mailgun-private-key)
+- [Mapbox API key](#mapbox-api-key)
+- [Microsoft Azure Tenant](#microsoft-azure-tenant)
+- [Microsoft Shared Access Signatures (SAS)](#microsoft-shared-access-signatures-sas)
+- [Microsoft Teams Webhook](#microsoft-teams-webhook)
+- [New Relic Personal API Key (NerdGraph)](#new-relic-personal-api-key-nerdgraph)
+- [New Relic REST API](#new-relic-rest-api)
+- [NPM token](#npm-token)
+- [OpenAI API Key](#openai-api-key)
+- [OpsGenie API Key](#opsgenie-api-key)
+- [Pagerduty API token](#pagerduty-api-token)
+- [Paypal client id and secret key](#paypal-client-id-and-secret-key)
+- [Pendo Integration Key](#pendo-integration-key)
+- [PivotalTracker API Token](#pivotaltracker-api-token)
+- [Razorpay API key and secret key](#razorpay-api-key-and-secret-key)
+- [Salesforce API key](#salesforce-api-key)
+- [SauceLabs Username and access Key](#saucelabs-username-and-access-key)
+- [SendGrid API Token](#sendgrid-api-token)
+- [Sentry Auth Token](#sentry-auth-token)
+- [Shodan API Key](#shodan-api-key)
+- [Slack API token](#slack-api-token)
+- [Slack Webhook](#slack-webhook)
+- [Sonarcloud Token](#sonarcloud-token)
+- [Spotify Access Token](#spotify-access-token)
+- [Square](#square)
+- [Stripe Live Token](#stripe-live-token)
+- [Telegram Bot API Token](#telegram-bot-api-token)
+- [Travis CI API token](#travis-ci-api-token)
+- [Twilio Account_sid and Auth token](#twilio-account_sid-and-auth-token)
+- [Twitter API Secret](#twitter-api-secret)
+- [Twitter Bearer token](#twitter-bearer-token)
+- [Visual Studio App Center API Token](#visual-studio-app-center-api-token)
+- [WakaTime API Key](#wakatime-api-key)
+- [WeGlot API Key](#weglot-api-key)
+- [WPEngine API Key](#wpengine-api-key)
+- [YouTube API Key](#youtube-api-key)
+- [Zapier Webhook Token](#zapier-webhook-token)
+- [Zendesk Access token](#zendesk-access-token)
+- [Zendesk API key](#zendesk-api-key)
+
+---
+
+## Detailed Information
+
+---
+
+### [ABTasty API Key](https://developers.abtasty.com/server-side.html#authentication)
+
+```bash
+curl "api_endpoint_here" -H "x-api-key: your_api_key"
+```
+
+---
+
+### [Algolia API key](https://www.algolia.com/doc/rest-api/search/#overview)
+
+If the key has the `listIndexes` permission, list indexes with:
+
+```bash
+curl --request GET \
+  --url https://<example-app-id>-1.algolianet.com/1/indexes/ \
+  --header 'content-type: application/json' \
+  --header 'x-algolia-api-key: <example-key>' \
+  --header 'x-algolia-application-id: <example-appid>'
+```
+
+Otherwise you will have to know the name of an index (check the app source code or the requests it does). Then to enumerate its content:
+
+```bash
+curl --request GET \
+  --url https://<example-app-id>-1.algolianet.com/1/indexes/<example-index> \
+  --header 'content-type: application/json' \
+  --header 'x-algolia-api-key: <example-key>' \
+  --header 'x-algolia-application-id: <example-appid>'
+```
+
+Be cautious when running this command, since the payload might execute within an administrative environment, depending on what index you are editing the `highlightPreTag` of. It's recommended to use a more silent payload (such as XSS Hunter) to prove the possible cross-site scripting attack.
+
+```bash
+curl --request PUT \
+  --url https://<application-id>-1.algolianet.com/1/indexes/<example-index>/settings \
+  --header 'content-type: application/json' \
+  --header 'x-algolia-api-key: <example-key>' \
+  --header 'x-algolia-application-id: <example-application-id>' \
+  --data '{"highlightPreTag": "<script>alert(1);</script>"}'
+```
+
+---
+
+### [Amplitude API Keys](https://help.amplitude.com/hc/en-us/articles/205406637-Export-API-Export-Your-Project-s-Event-Data)
+
+The response is a zipped archive of JSON files, with potentially multiple files per hour. Note that events prior to 2014-11-12 will be grouped by day instead of by the hour. If you request data for a time range during which no data has been collected for the project, you will receive a `404` response.
+
+```bash
+curl -u API_Key:Secret_Key 'https://amplitude.com/api/2/export?start=20200201T5&end=20210203T20' >> yourfilename.zip
+```
+
+---
+
+### [Asana Access Token](https://asana.com/developers/documentation/getting-started/auth#personal-access-token)
+
+```bash
+curl -H "Authorization: Bearer ACCESS_TOKEN" https://app.asana.com/api/1.0/users/me
+```
+
+---
+
+### [AWS Access Key ID and Secret](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-profiles.html)
+
+Install [awscli](https://aws.amazon.com/cli/), set the [access key and secret to environment variables](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html), and execute:
+
+```bash
+AWS_ACCESS_KEY_ID=xxxx AWS_SECRET_ACCESS_KEY=yyyy aws sts get-caller-identity
+```
+
+AWS credentials' permissions can be determined using [Enumerate-IAM](https://github.com/andresriancho/enumerate-iam). This gives a broader view of the discovered AWS credentials privileges instead of just checking S3 buckets.
+
+```bash
+git clone https://github.com/andresriancho/enumerate-iam
+cd enumerate-iam
+./enumerate-iam.py --access-key AKIA... --secret-key StF0q...
+```
+
+---
+
+### [Azure Application Insights APP ID and API Key](https://dev.applicationinsights.io/reference)
+
+Get the total number of requests made in the last 24 hours:
+
+```bash
+curl -H "x-api-key: {API_Key}" "https://api.applicationinsights.io/v1/apps/{APP_ID}/metrics/requests/count"
+```
+
+---
+
+### [Bazaarvoice Passkey](https://developer.bazaarvoice.com/conversations-api/home)
+
+A successful Passkey request returns a JSON object containing the company name.
+
+```bash
+curl 'https://which-cpv-api.bazaarvoice.com/clientInfo?conversationspasskey=<Passkey>' --insecure
+```
+
+---
+
+### [Bing Maps API Key](https://docs.microsoft.com/en-us/bingmaps/rest-services/locations/find-a-location-by-address)
+
+Visit this link to check for the key's validity. A valid key's response should start with `authenticationResultCode: "ValidCredentials"`.
+
+```
+https://dev.virtualearth.net/REST/v1/Locations?CountryRegion=US&adminDistrict=WA&locality=Somewhere&postalCode=98001&addressLine=100%20Main%20St.&key=API_KEY
+```
+
+---
+
+### [Bit.ly Access token](https://dev.bitly.com/authentication.html)
+
+Visit the following URL to check for validity:
+
+```
+https://api-ssl.bitly.com/v3/shorten?access_token=ACCESS_TOKEN&longUrl=https://www.google.com
+```
+
+---
+
+### [Branch.IO Key and Secret](https://docs.branch.io/pages/apps/deep-linking-api/#app-read)
+
+Visit the following URL to check for validity:
+
+```
+https://api2.branch.io/v1/app/KEY_HERE?branch_secret=SECRET_HERE
+```
+
+---
+
+### [BrowserStack Access Key](https://www.browserstack.com/automate/rest-api)
+
+```bash
+curl -u "USERNAME:ACCESS_KEY" https://api.browserstack.com/automate/plan.json
+```
+
+---
+
+### [Buildkite Access token](https://buildkite.com/docs/apis/rest-api)
+
+```bash
+curl -H "Authorization: Bearer ACCESS_TOKEN" \
+  https://api.buildkite.com/v2/access-token
+```
+
+---
+
+### [ButterCMS API Key](https://buttercms.com/docs/api/#authentication)
+
+```bash
+curl -X GET 'https://api.buttercms.com/v2/posts/?auth_token=your_api_token'
+```
+
+---
+
+### [Calendly API Key](https://developer.calendly.com/docs/)
+
+Get user information:
+
+```bash
+curl --header "X-TOKEN: <your_token>" https://calendly.com/api/v1/users/me
+```
+
+List Webhook Subscriptions:
+
+```bash
+curl --header "X-TOKEN: <your_token>" https://calendly.com/api/v1/hooks
+```
+
+---
+
+### [ChatGPT/OpenAI API Key](https://platform.openai.com/api-keys)
+
+**Linux/macOS:**
+```bash
+curl -k "https://api.openai.com/v1/responses" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <OPENAI_API_KEY>" \
+  -d '{"model": "gpt-4.1","input": "What is One Plus One"}'
+```
+
+**Windows:**
+```bash
+curl -k "https://api.openai.com/v1/responses" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <OPENAI_API_KEY>" \
+  -d "{\"model\": \"gpt-4.1\",\"input\":\"What is One Plus One\"}"
+```
+
+---
+
+### [CircleCI Access Token](https://circleci.com/docs/api/#api-overview)
+
+```bash
+curl https://circleci.com/api/v1.1/me?circle-token=<TOKEN>
+```
+
+---
+
+### [Cloudflare API key](https://api.cloudflare.com/#user-api-tokens-verify-token)
+
+```bash
+curl -X GET "https://api.cloudflare.com/client/v4/user/tokens/verify" \
+  -H "Authorization: Bearer <YOUR_API_TOKEN>"
+```
+
+---
+
+### [Cognito IDP Signup Enabled](https://docs.aws.amazon.com/cli/latest/reference/cognito-idp/sign-up.html)
+
+**Create a new user:**
+```bash
+aws cognito-idp sign-up \
+  --client-id <client-id> \
+  --username <username> \
+  --password <password> \
+  --user-attributes Name=email,Value=<email> \
+  --region <region>
+```
+
+**Confirm the user registration:**
+```bash
+aws cognito-idp confirm-sign-up \
+  --client-id <client-id> \
+  --username <username> \
+  --confirmation-code <code> \
+  --region <region>
+```
+
+**Initiate the authentication flow** (only if `USER_PASSWORD_AUTH` is enabled):
+```bash
+aws cognito-idp initiate-auth \
+  --client-id <client-id> \
+  --auth-flow USER_PASSWORD_AUTH \
+  --auth-parameters USERNAME=<username>,PASSWORD=<password> \
+  --region <region>
+```
+
+---
+
+### [Contentful Access Token](https://www.contentful.com/developers/docs/references/authentication)
+
+```bash
+curl -v https://cdn.contentful.com/spaces/SPACE_ID_HERE/entries\?access_token\=ACCESS_TOKEN_HERE
+```
+
+**Using Space ID, Delivery API token, or Preview API token:**
+```bash
+curl -X GET 'https://cdn.contentful.com/spaces/{SPACE_ID}/environments/master/entries?access_token={API_KEY}'
+```
+
+> The API key can be a Contentful Delivery or Preview API key.
+
+---
+
+### [Cypress Record Key](https://docs.cypress.io/guides/dashboard/projects.html#Record-key)
+
+To check `recordKey` validity, you'll also need `projectId` (usually found in `cypress.json`). Replace `{recordKey}` and `{projectId}` with your values.
+
+```bash
+curl -i -s -k -X POST \
+  -H 'x-route-version: 4' \
+  -H 'x-os-name: darwin' \
+  -H 'x-cypress-version: 5.5.0' \
+  -H 'host: api.cypress.io' \
+  -H 'accept: application/json' \
+  -H 'content-type: application/json' \
+  --data-binary '{"ci":{"params":null,"provider":null},"specs":["cypress/integration/examples/actions.spec.js"],"commit":{"sha":null,"branch":null,"authorName":null,"authorEmail":null,"message":null,"remoteOrigin":null,"defaultBranch":null},"group":null,"platform":{"osCpus":[],"osName":"darwin","osMemory":{"free":1153744896,"total":17179869184},"osVersion":"19.6.0","browserName":"Electron","browserVersion":"85.0.4183.121"},"parallel":null,"ciBuildId":null,"projectId":"{projectId}","recordKey":"{recordKey}","specPattern":null,"tags":[""]}' \
+  https://api.cypress.io/runs
+```
+
+- `200 OK` — both `projectId` and `recordKey` are valid
+- `404 Not Found` with `{"message":"Project not found. Invalid projectId."}` — invalid `projectId`
+- `401 Unauthorized` with `{"message":"Invalid Record Key."}` — invalid `recordKey`
+
+Example `projectId`: `1yxykz` | Example `recordKey`: `a216e7b4-4819-4713-b9c2-c5da60a1c48c`
+
+---
+
+### [DataDog API key](https://docs.datadoghq.com/api/)
+
+```bash
+curl "https://api.datadoghq.com/api/v1/dashboard?api_key=<api_key>&application_key=<application_key>"
+```
+
+---
+
+### [Databricks API key](https://docs.databricks.com/en/dev-tools/auth/index.html)
+
+```bash
+curl -X GET https://<databricks-instance>/api/2.0/clusters/list \
+  -H "Authorization: Bearer <API-KEY>"
+```
+
+---
+
+### [Delighted API key](https://app.delighted.com/docs/api)
+
+> Do not delete the `:` at the end.
+
+```bash
+curl https://api.delighted.com/v1/metrics.json \
+  -H "Content-Type: application/json" \
+  -u YOUR_DELIGHTED_API_KEY:
+```
+
+---
+
+### [Deviant Art Access Token](https://www.deviantart.com/developers/authentication)
+
+```bash
+curl https://www.deviantart.com/api/v1/oauth2/placebo -d access_token=Alph4num3r1ct0k3nv4lu3
+```
+
+---
+
+### [Deviant Art Secret](https://www.deviantart.com/developers/authentication)
+
+```bash
+curl https://www.deviantart.com/oauth2/token \
+  -d grant_type=client_credentials \
+  -d client_id=ID_HERE \
+  -d client_secret=mysecret
+```
+
+---
+
+### [DeepSeek API Key](https://api-docs.deepseek.com/)
+
+**Linux/macOS:**
+```bash
+curl -k "https://api.deepseek.com/chat/completions" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <DeepSeek_API_Key>" \
+  -d '{"model":"deepseek-chat","messages":[{"role":"system","content":"You are a helpful assistant."},{"role":"user","content":"Hello!"}],"stream":false}'
+```
+
+**Windows:**
+```bash
+curl -k "https://api.deepseek.com/chat/completions" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <DeepSeek_API_Key>" \
+  -d "{\"model\":\"deepseek-chat\",\"messages\":[{\"role\":\"system\",\"content\":\"You are a helpful assistant.\"},{\"role\":\"user\",\"content\":\"Hello!\"}],\"stream\":false}"
+```
+
+---
+
+### [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
+
+```bash
+curl -X POST https://api.dropboxapi.com/2/users/get_current_account \
+  --header "Authorization: Bearer TOKEN_HERE"
+```
+
+---
+
+### [Facebook Access Token](https://developers.facebook.com/tools/debug/accesstoken/)
+
+```
+https://developers.facebook.com/tools/debug/accesstoken/?access_token=ACCESS_TOKEN_HERE&version=v3.2
+```
+
+---
+
+### [Facebook AppSecret](https://developers.facebook.com/)
+
+You can generate access tokens by visiting:
+
+```
+https://graph.facebook.com/oauth/access_token?client_id=ID_HERE&client_secret=SECRET_HERE&redirect_uri=&grant_type=client_credentials
+```
+
+---
+
+### [Firebase](https://firebase.google.com/)
+
+Requires a **custom token** and an **API key**.
+
+1. Obtain ID token and refresh token from custom token and API key:
+```bash
+curl -s -XPOST -H 'content-type: application/json' \
+  -d '{"token":":custom_token","returnSecureToken":true}' \
+  'https://identitytoolkit.googleapis.com/v1/accounts:signInWithCustomToken?key=:api_key'
+```
+
+2. Exchange ID token for auth token:
+```bash
+curl -s -XPOST -H 'content-type: application/json' \
+  -d '{"idToken":":id_token"}' \
+  'https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyCustomToken?key=:api_key'
+```
+
+---
+
+### [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging)
+
+Reference: https://abss.me/posts/fcm-takeover
+
+```bash
+curl -s -X POST \
+  --header "Authorization: key=AI..." \
+  --header "Content-Type:application/json" \
+  'https://fcm.googleapis.com/fcm/send' \
+  -d '{"registration_ids":["1"]}'
+```
+
+---
+
+### [FreshDesk API Key](https://developers.freshdesk.com/api/#getting-started)
+
+```bash
+curl -v -u user@yourcompany.com:test \
+  -X GET 'https://domain.freshdesk.com/api/v2/groups/1'
+```
+
+> Replace `user@yourcompany.com` with your email, `test` with your API key, and `domain.freshdesk.com` with your instance URL. In case you get a `403`, try the endpoint `api/v2/tickets` which is accessible for all keys.
+
+---
+
+### [Github client id and client secret](https://developer.github.com/v3/#oauth2-keysecret)
+
+```bash
+curl 'https://api.github.com/users/whatever?client_id=xxxx&client_secret=yyyy'
+```
+
+---
+
+### [GitHub private SSH key](https://github.com/)
+
+SSH private keys can be tested against github.com to see if they are registered against an existing user account. If the key exists, the corresponding username will be provided. ([source](https://github.com/streaak/keyhacks/issues/2))
+
+```bash
+ssh -i <path to SSH private key> -T git@github.com
+# Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+---
+
+### [Github Token](https://developer.github.com/v3/)
+
+```bash
+curl -s -u "user:apikey" https://api.github.com/user
+curl -s -H "Authorization: token TOKEN_HERE" "https://api.github.com/users/USERNAME_HERE/orgs"
+
+# Check scope of your API token
+curl "https://api.github.com/rate_limit" -i -u "user:apikey" | grep "X-OAuth-Scopes:"
+```
+
+---
+
+### [Gitlab personal access token](https://docs.gitlab.com/ee/api/README.html#personal-access-tokens)
+
+```bash
+curl "https://gitlab.example.com/api/v4/projects?private_token=<your_access_token>"
+```
+
+---
+
+### [GitLab runner registration token](https://docs.gitlab.com/runner/register/)
+
+```bash
+docker run --rm gitlab/gitlab-runner register \
+  --non-interactive \
+  --executor "docker" \
+  --docker-image alpine:latest \
+  --url "https://gitlab.com/" \
+  --registration-token "PROJECT_REGISTRATION_TOKEN" \
+  --description "keyhacks-test" \
+  --maintenance-note "Testing token with keyhacks" \
+  --tag-list "docker,aws" \
+  --run-untagged="true" \
+  --locked="false" \
+  --access-level="not_protected"
+```
+
+---
+
+### [Google Cloud Service Account credentials](https://cloud.google.com/docs/authentication/production)
+
+Service Account credentials may be found in a JSON file like this:
+
+```json
+{
+  "type": "service_account",
+  "project_id": "...",
+  "private_key_id": "...",
+  "private_key": "-----BEGIN PRIVATE KEY-----...-----END PRIVATE KEY-----\n",
+  "client_email": "...",
+  "client_id": "...",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/..."
+}
+```
+
+Verify using `gcloud` ([installation guide](https://cloud.google.com/sdk/docs/quickstart-debian-ubuntu)):
+
+```bash
+gcloud auth activate-service-account --key-file=service_account.json
+# Activated service account credentials for: [...]
+gcloud auth print-access-token
+# ya29.c...
+```
+
+---
+
+### [Google Gemini API Key](https://aistudio.google.com/app/apikey)
+
+**Linux/macOS:**
+```bash
+curl -k \
+  -H 'Content-Type: application/json' \
+  -X POST \
+  -d '{"contents": [{"parts": [{"text": "What is One Plus One"}]}]}' \
+  "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=<GEMINI_API_KEY>"
+```
+
+**Windows:**
+```bash
+curl -k \
+  -H "Content-Type: application/json" \
+  -X POST \
+  -d "{\"contents\": [{\"parts\": [{\"text\": \"What is One Plus One\"}]}]}" \
+  "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=<GEMINI_API_KEY>"
+```
+
+---
+
+### [Google Maps API key](https://developers.google.com/maps/documentation/javascript/get-api-key)
+
+> **Note:** Key restrictions are set per service. When testing the key, if it is restricted/inactive on one service, try it with another.
+
+| Name | Endpoint | Pricing* |
+|------|----------|----------|
+| Static Maps | `https://maps.googleapis.com/maps/api/staticmap?center=45%2C10&zoom=7&size=400x400&key=KEY_HERE` | $2 |
+| Streetview | `https://maps.googleapis.com/maps/api/streetview?size=400x400&location=40.720032,-73.988354&fov=90&heading=235&pitch=10&key=KEY_HERE` | $7 |
+| Embed | `https://www.google.com/maps/embed/v1/place?q=place_id:ChIJyX7muQw8tokR2Vf5WBBk1iQ&key=KEY_HERE` | Varies |
+| Directions | `https://maps.googleapis.com/maps/api/directions/json?origin=Disneyland&destination=Universal+Studios+Hollywood4&key=KEY_HERE` | $5 |
+| Geocoding | `https://maps.googleapis.com/maps/api/geocode/json?latlng=40,30&key=KEY_HERE` | $5 |
+| Distance Matrix | `https://maps.googleapis.com/maps/api/distancematrix/json?units=imperial&origins=40.6655101,-73.89188969999998&destinations=40.6905615%2C-73.9976592&key=KEY_HERE` | $5 |
+| Find Place from Text | `https://maps.googleapis.com/maps/api/place/findplacefromtext/json?input=Museum%20of%20Contemporary%20Art%20Australia&inputtype=textquery&fields=photos,formatted_address,name,rating,opening_hours,geometry&key=KEY_HERE` | Varies |
+| Autocomplete | `https://maps.googleapis.com/maps/api/place/autocomplete/json?input=Bingh&types=%28cities%29&key=KEY_HERE` | Varies |
+| Elevation | `https://maps.googleapis.com/maps/api/elevation/json?locations=39.7391536,-104.9847034&key=KEY_HERE` | $5 |
+| Timezone | `https://maps.googleapis.com/maps/api/timezone/json?location=39.6034810,-119.6822510&timestamp=1331161200&key=KEY_HERE` | $5 |
+| Roads | `https://roads.googleapis.com/v1/nearestRoads?points=60.170880,24.942795\|60.170879,24.942796&key=KEY_HERE` | $10 |
+| Geolocate | `https://www.googleapis.com/geolocation/v1/geolocate?key=KEY_HERE` | $5 |
+
+*Pricing is in USD per 1000 requests (for the first 100k requests)*
+
+More information:
+- https://medium.com/@ozguralp/unauthorized-google-maps-api-key-usage-cases-and-why-you-need-to-care-1ccb28bf21e
+- https://github.com/ozguralp/gmapsapiscanner/
+- https://developers.google.com/maps/api-key-best-practices
+
+---
+
+### [Google Recaptcha key](https://developers.google.com/recaptcha/docs/verify)
+
+Send a POST to the following URL:
+
+```
+https://www.google.com/recaptcha/api/siteverify
+```
+
+`secret` and `response` are two required POST parameters, where `secret` is the key and `response` is the response to test for.
+
+Regular expression: `^6[0-9a-zA-Z_-]{39}$` — The API key always starts with `6` and is 40 chars long.
+
+---
+
+### [Grafana Access Token](https://grafana.com/docs/grafana/latest/developers/http_api/user/)
+
+**Bearer auth:**
+```bash
+curl -s -H "Authorization: Bearer your-api-key" http://your-grafana-server-url.com/api/user
+```
+
+**Basic auth:**
+```bash
+curl -u username:password http://your-grafana-server-url.com/api/user
+```
+
+---
+
+### [HashiCorp Vault Token](https://www.vaultproject.io/api/auth/token)
+
+```bash
+curl -s -H "X-Vault-Token: <your_token>" "https://vault.example.com/v1/auth/token/lookup-self"
+```
+
+---
+
+### [Help Scout OAUTH](https://developer.helpscout.com/mailbox-api/overview/authentication/)
+
+A successful access token request returns a JSON object containing `token_type`, `access_token`, `expires_in`.
+
+```bash
+curl -X POST https://api.helpscout.net/v2/oauth2/token \
+  --data "grant_type=client_credentials" \
+  --data "client_id={application_id}" \
+  --data "client_secret={application_secret}"
+```
+
+---
+
+### [Heroku API key](https://devcenter.heroku.com/articles/platform-api-quickstart)
+
+```bash
+curl -X POST https://api.heroku.com/apps \
+  -H "Accept: application/vnd.heroku+json; version=3" \
+  -H "Authorization: Bearer API_KEY_HERE"
+```
+
+---
+
+### [HubSpot API key](https://developers.hubspot.com/docs/methods/owners/get_owners)
+
+Get all owners:
+```
+https://api.hubapi.com/owners/v2/owners?hapikey={keyhere}
+```
+
+Get all contact details:
+```
+https://api.hubapi.com/contacts/v1/lists/all/contacts/all?hapikey={keyhere}
+```
+
+---
+
+### [Infura API key](https://docs.infura.io/infura/networks/ethereum/how-to/secure-a-project/project-id)
+
+```bash
+curl https://mainnet.infura.io/v3/<YOUR-API-KEY> \
+  -X POST \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","method":"eth_accounts","params":[],"id":1}'
+```
+
+---
+
+### [Instagram Access Token](https://developers.instagram.com/)
+
+```bash
+curl -X GET 'https://graph.instagram.com/me?fields=id,username&access_token={access-token}'
+```
+
+---
+
+### [Instagram Basic Display API Access Token](https://developers.facebook.com/docs/instagram-basic-display-api/getting-started)
+
+Format: `IGQVJ...`
+
+```bash
+curl -X GET 'https://graph.instagram.com/{user-id}?fields=id,username&access_token={access-token}'
+```
+
+---
+
+### [Instagram Graph API Access Token](https://developers.facebook.com/docs/instagram-api/getting-started)
+
+Format: `EAAJjmJ...`
+
+```bash
+curl -i -X GET 'https://graph.facebook.com/v8.0/me/accounts?access_token={access-token}'
+```
+
+---
+
+### [Ipstack API Key](https://ipstack.com/documentation)
+
+```bash
+curl 'https://api.ipstack.com/{ip_address}?access_key={keyhere}'
+```
+
+---
+
+### [Iterable API Key](https://api.iterable.com/api/docs)
+
+Export campaign analytics data in JSON format. Use of either `range` or `startDateTime` and `endDateTime` is required.
+
+```bash
+curl -H "Api_Key: {API_KEY}" \
+  "https://api.iterable.com/api/export/data.json?dataTypeName=emailSend&range=Today&onlyFields=List.empty"
+```
+
+---
+
+### [JumpCloud API Key](https://docs.jumpcloud.com/1.0/authentication-and-authorization/authentication-and-authorization-overview)
+
+#### v1
+
+```bash
+# List systems
+curl -H "x-api-key: APIKEYHERE" "https://console.jumpcloud.com/api/systems"
+curl -H "x-api-key: APIKEYHERE" "https://console.jumpcloud.com/api/systemusers"
+curl -H "x-api-key: APIKEYHERE" "https://console.jumpcloud.com/api/applications"
+```
+
+#### [v2](https://docs.jumpcloud.com/2.0/systems/list-the-associations-of-a-system)
+
+```bash
+curl -X GET https://console.jumpcloud.com/api/v2/systems/{System_ID}/memberof \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -H 'x-api-key: {API_KEY}'
+```
+
+---
+
+### [Jumio API Key](https://github.com/Jumio/mobile-sdk-android#authentication-and-encryption)
+
+1. Obtain ID token and refresh token from custom token and API key:
+```bash
+curl -s -XPOST \
+  -H 'content-type: application/json' \
+  -d '{"token":":custom_token","returnSecureToken":true}' \
+  'https://identitytoolkit.googleapis.com/v1/accounts:signInWithCustomToken?key=:api_key'
+```
+
+2. Exchange ID token for auth token:
+```bash
+curl -s -X POST \
+  -H 'content-type: application/json' \
+  -d '{"idToken":"id_token"}' \
+  'https://www.googleapis.com/identitytoolkit/v3/relyingparty/verifyCustomToken?key=api_key'
+```
+
+3. Get Jumio OAuth2 token:
+```bash
+curl --request POST \
+  --location 'https://auth.emea-1.jumio.ai/oauth2/token' \
+  --header 'Accept: application/json' \
+  --header 'Content-Type: application/x-www-form-urlencoded' \
+  --data-raw 'grant_type=client_credentials' \
+  --basic --user {API_KEY}:{APY_SECRET}
+```
+
+---
+
+### [Keen.io API Key](https://keen.io/docs/api/)
+
+Get all collections for a specific project:
+
+```bash
+curl "https://api.keen.io/3.0/projects/PROJECT_ID/events?api_key=READ_KEY"
+```
+
+---
+
+### [LinkedIn OAUTH](https://docs.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow?context=linkedin/context)
+
+A successful access token request returns a JSON object containing `access_token` and `expires_in`.
+
+```bash
+curl -XPOST \
+  -H "Content-type: application/x-www-form-urlencoded" \
+  -d 'grant_type=client_credentials&client_id=<client-ID>&client_secret=<client-secret>' \
+  'https://www.linkedin.com/oauth/v2/accessToken'
+```
+
+---
+
+### [Lokalise API Key](https://app.lokalise.com/api2docs/curl/#resource-authentication)
+
+```bash
+curl --request GET \
+  --url https://api.lokalise.com/api2/projects/ \
+  --header 'x-api-token: [API-KEY-HERE]'
+```
+
+---
+
+### [Loqate API Key](https://www.loqate.com/resources/support/apis)
+
+```bash
+curl 'http://api.addressy.com/Capture/Interactive/Find/v1.00/json3.ws?Key=<KEY_HERE>&Countries=US,CA&Language=en&Limit=5&Text=BHAR'
+```
+
+---
+
+### [MailChimp API Key](https://developer.mailchimp.com/documentation/mailchimp/reference/overview/)
+
+```bash
+curl --request GET \
+  --url 'https://<dc>.api.mailchimp.com/3.0/' \
+  --user 'anystring:<API_KEY>' \
+  --include
+```
+
+---
+
+### [MailGun Private Key](https://documentation.mailgun.com/en/latest/api_reference.html)
+
+```bash
+curl --user 'api:YOUR_API_KEY' "https://api.mailgun.net/v3/domains"
+```
+
+---
+
+### [Mapbox API key](https://docs.mapbox.com/api/)
+
+Mapbox secret keys start with `sk`, public tokens with `pk`, and temporary tokens with `tk`.
+
+```bash
+# Geocoding
+curl "https://api.mapbox.com/geocoding/v5/mapbox.places/Los%20Angeles.json?access_token=ACCESS_TOKEN"
+
+# Check token validity
+curl "https://api.mapbox.com/tokens/v2?access_token=YOUR_MAPBOX_ACCESS_TOKEN"
+
+# Get list of all tokens for an account (requires Secret Token with appropriate scope)
+curl "https://api.mapbox.com/tokens/v2/MAPBOX_USERNAME_HERE?access_token=YOUR_MAPBOX_ACCESS_TOKEN"
+```
+
+---
+
+### [Microsoft Azure Tenant](https://docs.microsoft.com/en-us/azure/)
+
+**Format:**
+```
+CLIENT_ID:     [0-9a-z\-]{36}
+CLIENT_SECRET: [0-9A-Za-z\+\=]{40,50}
+TENANT_ID:     [0-9a-z\-]{36}
+```
+
+**Verification:**
+```bash
+curl -X POST \
+  -H "Content-Type: application/x-www-form-urlencoded" \
+  -d 'client_id=<CLIENT_ID>&scope=https%3A%2F%2Fgraph.microsoft.com%2F.default&client_secret=<CLIENT_SECRET>&grant_type=client_credentials' \
+  'https://login.microsoftonline.com/<TENANT_ID>/oauth2/v2.0/token'
+```
+
+---
+
+### [Microsoft Shared Access Signatures (SAS)](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/storage/common/storage-dotnet-shared-access-signature-part-1.md)
+
+The following PowerShell can be used to test a Shared Access Signature Token:
+
+```powershell
+static void UseAccountSAS(string sasToken)
+{
+    StorageCredentials accountSAS = new StorageCredentials(sasToken);
+    CloudStorageAccount accountWithSAS = new CloudStorageAccount(accountSAS, "account-name", endpointSuffix: null, useHttps: true);
+    CloudBlobClient blobClientWithSAS = accountWithSAS.CreateCloudBlobClient();
+
+    blobClientWithSAS.SetServiceProperties(new ServiceProperties()
+    {
+        HourMetrics = new MetricsProperties()
+        {
+            MetricsLevel = MetricsLevel.ServiceAndApi,
+            RetentionDays = 7,
+            Version = "1.0"
+        },
+        MinuteMetrics = new MetricsProperties()
+        {
+            MetricsLevel = MetricsLevel.ServiceAndApi,
+            RetentionDays = 7,
+            Version = "1.0"
+        },
+        Logging = new LoggingProperties()
+        {
+            LoggingOperations = LoggingOperations.All,
+            RetentionDays = 14,
+            Version = "1.0"
+        }
+    });
+
+    ServiceProperties serviceProperties = blobClientWithSAS.GetServiceProperties();
+    Console.WriteLine(serviceProperties.HourMetrics.MetricsLevel);
+    Console.WriteLine(serviceProperties.HourMetrics.RetentionDays);
+    Console.WriteLine(serviceProperties.HourMetrics.Version);
+}
+```
+
+---
+
+### [Microsoft Teams Webhook](https://learn.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/how-to/connectors-using)
+
+If the below command returns `Summary or Text is required.`, the URL is valid. `Invalid webhook URL` or any other response indicates an invalid URL.
+
+```bash
+curl -H "Content-Type:application/json" -d "{'text':''}" "YOUR_WEBHOOK_URL"
+```
+
+---
+
+### [New Relic Personal API Key (NerdGraph)](https://docs.newrelic.com/docs/apis/nerdgraph/get-started/introduction-new-relic-nerdgraph#endpoint)
+
+```bash
+curl -X POST https://api.newrelic.com/graphql \
+  -H 'Content-Type: application/json' \
+  -H 'API-Key: YOUR_API_KEY' \
+  -d '{ "query": "{ requestContext { userId apiKey } }" }'
+```
+
+---
+
+### [New Relic REST API](https://docs.newrelic.com/docs/apis/rest-api-v2/application-examples-v2/list-your-app-id-metric-timeslice-data-v2)
+
+```bash
+curl -X GET 'https://api.newrelic.com/v2/applications.json' \
+  -H "X-Api-Key:${APIKEY}" -i
+```
+
+If valid, test further to see if it's an [admin key](https://docs.newrelic.com/docs/apis/get-started/intro-apis/types-new-relic-api-keys#admin).
+
+---
+
+### [NPM token](https://docs.npmjs.com/about-authentication-tokens)
+
+**Using npm:**
+```bash
+export NPM_TOKEN="00000000-0000-0000-0000-000000000000"
+echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > .npmrc
+npm whoami
+```
+
+**Querying the API directly:**
+```bash
+curl -H 'authorization: Bearer 00000000-0000-0000-0000-000000000000' 'https://registry.npmjs.org/-/whoami'
+```
+
+Responses:
+- Username returned → success
+- `401 Unauthorized` → token doesn't exist
+- `403 Forbidden` → IP address not whitelisted (try from a different IP range)
+
+> NPM tokens can be [CIDR-whitelisted](https://docs.npmjs.com/creating-and-viewing-authentication-tokens#creating-tokens-with-the-cli). Some companies use registries other than `registry.npmjs.org` — replace accordingly.
+
+---
+
+### [OpenAI API Key](https://platform.openai.com/docs/api-reference)
+
+List files:
+```bash
+curl -X GET \
+  -H "Authorization: Bearer YOUR_OPENAI_API_KEY" \
+  https://api.openai.com/v1/files
+```
+
+Chat completion:
+```bash
+curl "https://api.openai.com/v1/chat/completions" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -d '{
+    "model": "gpt-4o-mini",
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant."},
+      {"role": "user", "content": "Write a haiku that explains the concept of recursion."}
+    ]
+  }'
+```
+
+> Unauthorized usage can lead to significant financial costs given the potential rate and volume of API calls.
+
+---
+
+### [OpsGenie API Key](https://docs.opsgenie.com/docs/api-overview)
+
+```bash
+curl https://api.opsgenie.com/v2/alerts -H 'Authorization: GenieKey API_KEY'
+```
+
+---
+
+### [Pagerduty API token](https://support.pagerduty.com/docs/using-the-api)
+
+```bash
+curl -H "Accept: application/vnd.pagerduty+json;version=2" \
+  -H "Authorization: Token token=TOKEN_HERE" \
+  -X GET \
+  "https://api.pagerduty.com/schedules"
+```
+
+---
+
+### [Paypal client id and secret key](https://developer.paypal.com/docs/api/get-an-access-token-curl/)
+
+```bash
+curl -v https://api.sandbox.paypal.com/v1/oauth2/token \
+  -H "Accept: application/json" \
+  -H "Accept-Language: en_US" \
+  -u "client_id:secret" \
+  -d "grant_type=client_credentials"
+```
+
+The access token can be further used to extract data. Verify using:
+
+```bash
+curl -v -X GET "https://api.sandbox.paypal.com/v1/identity/oauth2/userinfo?schema=paypalv1.1" \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer [ACCESS_TOKEN]"
+```
+
+---
+
+### [Pendo Integration Key](https://help.pendo.io/resources/support-library/api/index.html?bash#authentication)
+
+```bash
+curl -X GET https://app.pendo.io/api/v1/feature \
+  -H 'content-type: application/json' \
+  -H 'x-pendo-integration-key:KEY_HERE'
+
+curl -X GET https://app.pendo.io/api/v1/metadata/schema/account \
+  -H 'content-type: application/json' \
+  -H 'x-pendo-integration-key:KEY_HERE'
+```
+
+---
+
+### [PivotalTracker API Token](https://www.pivotaltracker.com/help/api/#top)
+
+List user information:
+```bash
+curl -X GET \
+  -H "X-TrackerToken: $TOKEN" \
+  "https://www.pivotaltracker.com/services/v5/me?fields=%3Adefault"
+```
+
+Obtain API token with valid credentials:
+```bash
+curl -s -X GET --user 'USER:PASSWORD' \
+  "https://www.pivotaltracker.com/services/v5/me" -o pivotaltracker.json
+jq --raw-output .api_token pivotaltracker.json
+```
+
+---
+
+### [Razorpay API key and secret key](https://razorpay.com/docs/api/)
+
+```bash
+curl -u <YOUR_KEY_ID>:<YOUR_KEY_SECRET> \
+  https://api.razorpay.com/v1/payments
+```
+
+---
+
+### [Salesforce API key](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm)
+
+```bash
+curl https://instance_name.salesforce.com/services/data/v20.0/ \
+  -H 'Authorization: Bearer access_token_here'
+```
+
+---
+
+### [SauceLabs Username and access Key](https://wiki.saucelabs.com/display/DOCS/Account+Methods)
+
+```bash
+curl -u USERNAME:ACCESS_KEY https://saucelabs.com/rest/v1/users/USERNAME
+```
+
+---
+
+### [SendGrid API Token](https://docs.sendgrid.com/api-reference)
+
+```bash
+curl -X GET "https://api.sendgrid.com/v3/scopes" \
+  -H "Authorization: Bearer SENDGRID_TOKEN-HERE" \
+  -H "Content-Type: application/json"
+```
+
+---
+
+### [Sentry Auth Token](https://docs.sentry.io/api/)
+
+Return a list of projects available to the authenticated session:
+
+```bash
+curl https://sentry.io/api/0/projects/ \
+  -H 'Authorization: Bearer <auth_token>'
+```
+
+---
+
+### [Shodan API Key](https://developer.shodan.io/api/requirements)
+
+```bash
+curl "https://api.shodan.io/shodan/host/8.8.8.8?key=TOKEN_HERE"
+```
+
+Also check notifier endpoint:
+```bash
+curl -X GET "https://api.shodan.io/notifier?key={YOUR_API_KEY}"
+```
+
+---
+
+### [Slack API token](https://api.slack.com/web)
+
+```bash
+curl -sX POST "https://slack.com/api/auth.test?token=xoxp-TOKEN_HERE&pretty=1"
+```
+
+Or:
+
+```bash
+curl -sX POST "https://slack.com/api/auth.test" \
+  -H "Accept: application/json; charset=utf-8" \
+  -H "Authorization: Bearer xoxb-TOKEN_HERE"
+```
+
+---
+
+### [Slack Webhook](https://api.slack.com/incoming-webhooks)
+
+If the below command returns `missing_text_or_fallback_or_attachments`, the URL is valid. Any other response means the URL is invalid.
+
+```bash
+curl -s -X POST -H "Content-type: application/json" \
+  -d '{"text":""}' \
+  "https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX"
+```
+
+---
+
+### [Sonarcloud Token](https://sonarcloud.io/web_api)
+
+```bash
+curl -u <token>: "https://sonarcloud.io/api/authentication/validate"
+```
+
+---
+
+### [Spotify Access Token](https://developer.spotify.com/documentation/general/guides/authorization-guide/)
+
+```bash
+curl -H "Authorization: Bearer <ACCESS_TOKEN>" https://api.spotify.com/v1/me
+```
+
+---
+
+### [Square](https://squareup.com/)
+
+**Detection:**
+- App ID / Client Secret: `sq0[a-z]{3}-[0-9A-Za-z\-_]{22,43}`
+- Auth Token: `EAAA[a-zA-Z0-9]{60}`
+
+**Test App ID & Client Secret:**
+```bash
+curl "https://squareup.com/oauth2/revoke" \
+  -d '{"access_token":"[RANDOM_STRING]","client_id":"[APP_ID]"}' \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Client [CLIENT_SECRET]"
+```
+
+Response for valid credentials: *(empty)*
+
+Response for invalid credentials:
+```json
+{
+  "message": "Not Authorized",
+  "type": "service.not_authorized"
+}
+```
+
+**Test Auth Token:**
+```bash
+curl https://connect.squareup.com/v2/locations \
+  -H "Authorization: Bearer [AUTH_TOKEN]"
+```
+
+Response for valid credentials:
+```json
+{"locations":[{"id":"CBASELqoYPXr7RtT-9BRMlxGpfcgAQ","name":"Coffee & Toffee SF","address":{"address_line_1":"1455 Market Street","locality":"San Francisco","administrative_district_level_1":"CA","postal_code":"94103","country":"US"},"timezone":"America/Los_Angeles"...
+```
+
+Response for invalid credentials:
+```json
+{"errors":[{"category":"AUTHENTICATION_ERROR","code":"UNAUTHORIZED","detail":"This request could not be authorized."}]}
+```
+
+---
+
+### [Stripe Live Token](https://stripe.com/docs/api/authentication)
+
+```bash
+curl https://api.stripe.com/v1/charges -u token_here:
+```
+
+> Keep the colon at the end of the token to prevent `cURL` from requesting a password.
+
+Token format: `sk_live_24charshere` (24 characters from `a-z A-Z 0-9`). There is also a test key (`sk_test_...`) but it is worthless for bug bounty purposes. The live key can be used to extract charges, product lists, and more (but never full credit card info — Stripe only returns the last 4 digits).
+
+---
+
+### [Telegram Bot API Token](https://core.telegram.org/bots/api#making-requests)
+
+```bash
+curl https://api.telegram.org/bot<TOKEN>/getMe
+```
+
+---
+
+### [Travis CI API token](https://developer.travis-ci.com/gettingstarted)
+
+```bash
+curl -H "Travis-API-Version: 3" \
+  -H "Authorization: token <TOKEN>" \
+  https://api.travis-ci.org/repos
+```
+
+---
+
+### [Twilio Account_sid and Auth token](https://www.twilio.com/docs/iam/api/account)
+
+```bash
+curl -X GET 'https://api.twilio.com/2010-04-01/Accounts.json' \
+  -u ACCOUNT_SID:AUTH_TOKEN
+```
+
+---
+
+### [Twitter API Secret](https://developer.twitter.com/en/docs/basics/authentication/guides/bearer-tokens.html)
+
+```bash
+curl -u 'API key:API secret key' \
+  --data 'grant_type=client_credentials' \
+  'https://api.twitter.com/oauth2/token'
+```
+
+---
+
+### [Twitter Bearer token](https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/api-reference/aaa-premium)
+
+```bash
+curl --request GET \
+  --url https://api.twitter.com/1.1/account_activity/all/subscriptions/count.json \
+  --header 'authorization: Bearer TOKEN'
+```
+
+---
+
+### [Visual Studio App Center API Token](https://docs.microsoft.com/en-us/appcenter/api-docs/)
+
+1. List all app projects for the API Token:
+```bash
+curl -sX GET "https://api.appcenter.ms/v0.1/apps" \
+  -H "Content-Type: application/json" \
+  -H "X-Api-Token: {your_api_token}"
+```
+
+2. Fetch the latest app build information for a particular project (use `name` and `owner.name` from Step 1):
+```bash
+curl -sX GET "https://api.appcenter.ms/v0.1/apps/{owner.name}/{name}/releases/latest" \
+  -H "Content-Type: application/json" \
+  -H "X-Api-Token: {your_api_token}"
+```
+
+---
+
+### [WakaTime API Key](https://wakatime.com/developers)
+
+```bash
+curl "https://wakatime.com/api/v1/users/current?api_key=KEY_HERE"
+```
+
+---
+
+### [WeGlot API Key](https://weglot.com/)
+
+```bash
+curl -X POST \
+  'https://api.weglot.com/translate?api_key=my_api_key' \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "l_from":"en",
+    "l_to":"fr",
+    "request_url":"https://www.website.com/",
+    "words":[
+      {"w":"This is a blue car", "t": 1},
+      {"w":"This is a black car", "t": 1}
+    ]
+  }'
+```
+
+---
+
+### [WPEngine API Key](https://wpengineapi.com/)
+
+See also [@hateshape](https://github.com/hateshape/)'s gist: https://gist.github.com/hateshape/2e671ea71d7c243fac7ebf51fb738f0a
+
+```bash
+curl "https://api.wpengine.com/1.2/?method=site&account_name=ACCOUNT_NAME&wpe_apikey=WPENGINE_APIKEY"
+```
+
+---
+
+### [YouTube API Key](https://developers.google.com/youtube/v3/docs/)
+
+Fetch content details for a YouTube channel (example uses PewDiePie's channel):
+
+```bash
+curl -iLk 'https://www.googleapis.com/youtube/v3/activities?part=contentDetails&maxResults=25&channelId=UC-lHJZR3Gqxm24_Vd_AJ5Yw&key={KEY_HERE}'
+```
+
+---
+
+### [Zapier Webhook Token](https://zapier.com/help/how-get-started-webhooks-zapier/)
+
+```bash
+curl -H "Accept: application/json" \
+  -H "Content-Type: application/json" \
+  -X POST \
+  -d '{"name":"streaak"}' \
+  "webhook_url_here"
+```
+
+---
+
+### [Zendesk Access token](https://support.zendesk.com/hc/en-us/articles/203663836-Using-OAuth-authentication-with-your-application)
+
+```bash
+curl https://{subdomain}.zendesk.com/api/v2/tickets.json \
+  -H "Authorization: Bearer ACCESS_TOKEN"
+```
+
+---
+
+### [Zendesk API key](https://developer.zendesk.com/api-reference/ticketing/introduction/)
+
+API tokens are auto-generated passwords in the Support admin interface and are different from OAuth tokens.
+
+```bash
+curl https://{target}.zendesk.com/api/v2/users.json \
+  -u support@{target}.com/token:{here your token}
+```
+
+---
+
+## Baidu Map API (Python example)
+
+```python
+import requests
+
+api_key = "XXX"
+base_url = "http://api.map.baidu.com/geocoder/v2/"
+
+lat = 33.812511
+lng = -117.918976
+
+params = {
+    "ak": api_key,
+    "output": "json",
+    "location": f"{lat},{lng}",
+    "pois": 1
+}
+
+response = requests.get(base_url, params=params)
+
+if response.status_code == 200:
+    data = response.json()
+    result = data['result']
+    print(result)
+else:
+    print("Request failed with status code:", response.status_code)
+```
+
+---
+
+## Contributing
+
+Contributions from the public are welcome.
+
